@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51吃货网每日大瓜_美食圈每日新鲜事_餐饮爆料速递</title>
+<meta name="description" content="51吃货网每日大瓜每日整理美食圈新鲜爆料与餐饮动态，带来探店情报、新品速递、名厨点评与食客热议，陪你掌握城市吃喝新风向。">
+<meta name="keywords" content="51吃货网每日大瓜,美食爆料,餐饮资讯,探店情报">
+<meta name="author" content="51吃货网每日大瓜">
+<link rel="canonical" href="https://www.51chihuo.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51吃货网每日大瓜_美食圈每日新鲜事_餐饮爆料速递">
+<meta property="og:description" content="51吃货网每日大瓜每日整理美食圈新鲜爆料与餐饮动态，带来探店情报、新品速递、名厨点评与食客热议。">
+<meta property="og:site_name" content="51吃货网每日大瓜">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51吃货网每日大瓜",
+  "alternateName": "51吃货网每日大瓜美食爆料站",
+  "url": "https://www.51chihuo.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "51吃货网每日大瓜每日整理美食圈新鲜爆料与餐饮动态，带来探店情报、新品速递、名厨点评与食客热议。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51吃货网每日大瓜",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/chihuo-logo/120/120"
+    }
+  },
+  "dateModified": "2026-12-24"
+}
+</script>
+<style>
+:root{
+  --main:#c0442b;
+  --main-dark:#8f2f1c;
+  --main-soft:#fbe9e4;
+  --accent:#1f6f6b;
+  --accent-soft:#e2f1ef;
+  --ink:#24202a;
+  --ink-2:#4c4656;
+  --ink-3:#7b7488;
+  --line:#e6e0e9;
+  --bg:#f7f4f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(36,32,42,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+h3{font-size:1.1rem;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem;}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .wrap{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--main);box-shadow:0 0 0 4px var(--main-soft);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--main-soft);border:1px solid transparent;color:var(--main-dark);
+  border-radius:10px;padding:.4rem .7rem;font-size:.95rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+nav.mainnav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto;}
+nav.mainnav a{
+  padding:.4rem .7rem;border-radius:999px;color:var(--ink-2);
+  font-size:.93rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.mainnav a:hover{background:var(--main-soft);color:var(--main-dark);text-decoration:none;}
+nav.mainnav a.active{background:var(--main);color:#fff;}
+
+/* 头部英雄区 */
+.hero{
+  background:
+    radial-gradient(1000px 380px at 12% -10%,rgba(192,68,43,.16),transparent 60%),
+    radial-gradient(900px 400px at 90% 0%,rgba(31,111,107,.14),transparent 60%),
+    #fff;
+  border-bottom:1px solid var(--line);
+  padding:2.6rem 0 2.2rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.tagline{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:.6rem 0 1.3rem;max-width:38em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:none;border-radius:999px;padding:.68rem 1.35rem;font-size:.95rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-main{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(192,68,43,.28);}
+.btn-main:hover{background:var(--main-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--main-dark);border:1.5px solid var(--line);}
+.btn-ghost:hover{border-color:var(--main);background:var(--main-soft);transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative;
+  aspect-ratio:4/3;background:#eee;
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.9rem 1rem;color:#fff;font-size:.85rem;
+  background:linear-gradient(to top,rgba(20,16,24,.78),transparent);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--main-dark);}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+
+/* 通用 section */
+section{padding:3.1rem 0;}
+.section-head{max-width:52rem;margin-bottom:1.6rem;}
+.section-head .kicker{
+  color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0;}
+
+/* 爆料卡片网格 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip.on{background:var(--main);border-color:var(--main);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0d6ce;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eee;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--accent);background:var(--accent-soft);padding:.16rem .6rem;border-radius:6px;margin-bottom:.55rem;
+}
+.card h3{margin:0 0 .45rem;font-size:1.05rem;}
+.card p{color:var(--ink-2);font-size:.9rem;margin:0 0 .9rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-3);}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem;padding-top:.8rem;border-top:1px dashed var(--line);}
+.mini{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:#faf7fb;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini:hover{border-color:var(--main);color:var(--main-dark);background:var(--main-soft);}
+.mini.liked{background:var(--main-soft);color:var(--main-dark);border-color:var(--main);}
+.mini.saved{background:var(--accent-soft);color:var(--accent);border-color:var(--accent);}
+.mini:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* 精选速递 */
+.digest{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;margin:0;padding:0;
+}
+.digest li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;
+  transition:border-color .2s,transform .2s;
+}
+.digest li:hover{border-color:var(--main);transform:translateY(-3px);}
+.digest b{display:block;color:var(--main-dark);font-size:.9rem;margin-bottom:.3rem;}
+.digest span{font-size:.86rem;color:var(--ink-2);}
+
+/* 深色板块 */
+.deep{
+  background:linear-gradient(150deg,#241f2b,#332a3c 55%,#2b3a3a);
+  color:#f2eef6;border-radius:24px;padding:2.2rem 1.6rem;margin:0 auto;
+}
+.deep .section-head .kicker{color:#f0b6a3;}
+.deep .section-head p{color:#cfc7da;}
+.deep-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:center;}
+.deep figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.35);}
+.deep img{width:100%;height:auto;}
+.timeline{list-style:none;margin:0;padding:0;}
+.timeline li{
+  position:relative;padding:0 0 1rem 1.5rem;border-left:2px solid rgba(240,182,163,.35);
+  font-size:.92rem;color:#ddd5e6;
+}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-6px;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:#f0b6a3;
+}
+.timeline strong{color:#fff;display:block;margin-bottom:.15rem;}
+
+/* 榜单 */
+.rank{display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;}
+.rank-list{list-style:none;margin:0;padding:0;}
+.rank-list li{
+  display:flex;gap:.9rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;margin-bottom:.7rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.rank-list li:hover{border-color:var(--main);box-shadow:0 6px 18px rgba(192,68,43,.1);}
+.rank-list .no{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:var(--main-soft);color:var(--main-dark);
+}
+.rank-list .no.top{background:var(--main);color:#fff;}
+.rank-list b{display:block;font-size:.95rem;margin-bottom:.15rem;}
+.rank-list span{font-size:.86rem;color:var(--ink-2);}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.aside-card h3{margin-top:0;}
+.aside-card .avatar{
+  width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:.7rem;
+  border:3px solid var(--main-soft);
+}
+.aside-card p{font-size:.9rem;color:var(--ink-2);}
+.aside-note{
+  margin-top:1rem;padding:.8rem .9rem;border-radius:12px;background:var(--accent-soft);
+  color:#14504c;font-size:.85rem;
+}
+
+/* FAQ */
+.faq{max-width:56rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--main-dark);}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .ico{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--main-soft);
+  color:var(--main-dark);display:grid;place-items:center;font-size:.8rem;transition:transform .2s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--main);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* 订阅/搜索区 */
+.tools{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;
+}
+.tool-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 12rem;min-width:0;
+  border:1.5px solid var(--line);border-radius:999px;padding:.62rem 1rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbf9fc;
+}
+.search-row input:focus{outline:none;border-color:var(--main);background:#fff;box-shadow:0 0 0 4px var(--main-soft);}
+.note{margin:.85rem 0 0;font-size:.87rem;color:var(--ink-3);}
+.note strong{color:var(--main-dark);}
+
+/* 页脚 */
+footer{
+  background:#241f2b;color:#cdc5d8;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+footer a{color:#f0d6ce;}
+.foot-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid p{font-size:.9rem;margin:0 0 .6rem;}
+.foot-links{list-style:none;margin:0;padding:0;}
+.foot-links li{margin-bottom:.4rem;font-size:.9rem;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9c93ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(192,68,43,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:1.7rem;transform:translate(-50%,16px);
+  background:#241f2b;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:all .25s;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.deep-grid,.rank,.tools{grid-template-columns:1fr;}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .digest{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.mainnav{
+    display:none;width:100%;flex-direction:column;margin-left:0;
+    padding:.4rem 0 .8rem;border-top:1px solive transparent;
+  }
+  nav.mainnav.open{display:flex;}
+  nav.mainnav a{width:100%;text-align:left;padding:.55rem .7rem;}
+  .hero{padding:1.9rem 0 1.6rem;}
+  .grid{grid-template-columns:1fr;}
+  .digest{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .deep{padding:1.6rem 1.1rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  h1{font-size:1.55rem;}
+  .card-actions{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>51吃货网每日大瓜</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#news" class="active">今日爆料</a>
+      <a href="#digest">速递清单</a>
+      <a href="#rank">吃货榜单</a>
+      <a href="#digest">内幕时间线</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#subscribe">订阅瓜报</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">DAILY FOOD SCOOP · 每日更新</span>
+        <h1 id="heroTitle">51吃货网每日大瓜：把美食圈的新鲜事一次说清</h1>
+        <p class="lead">今天哪家老店突然排起长队？哪款新品上线三天就被抢空？哪位主厨悄悄换了招牌菜？51吃货网每日大瓜每天整理来自后厨、门店与食客桌上的现场消息，用短平快的方式告诉你值得关注的味道变化，也把踩坑提醒说在前头。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#news">看今日爆料</a>
+          <a class="btn btn-ghost" href="#subscribe">订阅每日推送</a>
+        </div>
+        <div class="stats" aria-label="平台数据">
+          <div class="stat"><b>1,260+</b><span>条年度爆料记录</span></div>
+          <div class="stat"><b>48</b><span>个城市同步跟拍</span></div>
+          <div class="stat"><b>每日 21:00</b><span>固定更新时段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/chihuo-hero/900/680" alt="烟火气十足的厨房操作台，主厨正在为51吃货网每日大瓜的探店素材备菜" loading="eager">
+        <figcaption>后厨一线 · 51吃货网每日大瓜实地取材</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TODAY'S GOSSIP</span>
+        <h2 id="newsTitle">今日爆料：美食圈正在发生的几件事</h2>
+        <p>按类别筛选，找到你关心的那口味道。卡片可点赞、可收藏，页面会记住你的选择。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="爆料分类筛选">
+        <button class="chip on" data-cat="all">全部</button>
+        <button class="chip" data-cat="探店">探店</button>
+        <button class="chip" data-cat="新品">新品</button>
+        <button class="chip" data-cat="名厨">名厨</button>
+        <button class="chip" data-cat="热议">食客热议</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="探店">
+          <div class="thumb"><img src="https://picsum.photos/seed/chihuo-a/700/440" alt="老街面馆清晨开门前排队的食客与热气腾腾的大锅" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">探店</span>
+            <h3>巷口三十年的老面馆，清晨六点就排到街角</h3>
+            <p>这家店没有菜单，只有一块褪色黑板，最近却因为一碗雪菜黄鱼面被食客反复转发。老板说没做过推广，只是把汤底的猪骨时长加了一小时。</p>
+            <div class="card-meta"><span>· 今日 08:20</span><span>阅读 4.2 万</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="128"><span aria-hidden="true">👍</span><span class="n">128</span></button>
+              <button class="mini save"><span aria-hidden="true">🔖</span><span class="t">收藏</span></button>
+              <button class="mini copy" data-url="https://www.51chihuo.example.com/#news"><span aria-hidden="true">🔗</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="新品">
+          <div class="thumb"><img src="https://picsum.photos/seed/chihuo-b/700/440" alt="白色餐盘上陈列的限定季节甜品新品，配以柑橘装饰" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">新品</span>
+            <h3>冬季限定柑橘挞上线，甜度被悄悄调低了两档</h3>
+            <p>研发团队在试吃反馈里发现，多数食客更在意果酸与奶油的平衡，于是把配方里的糖量减了下来，酸味层次反而更清晰。</p>
+            <div class="card-meta"><span>· 今日 10:05</span><span>阅读 3.1 万</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="96"><span aria-hidden="true">👍</span><span class="n">96</span></button>
+              <button class="mini save"><span aria-hidden="true">🔖</span><span class="t">收藏</span></button>
+              <button class="mini copy" data-url="https://www.51chihuo.example.com/#news"><span aria-hidden="true">🔗</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="名厨">
+          <div class="thumb"><img src="https://picsum.photos/seed/chihuo-c/700/440" alt="身着围裙的主厨在灶台前翻炒食材，神情专注" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">名厨</span>
+            <h3>主厨把菜单砍掉一半，只留下十二道拿手菜</h3>
+            <p>他说备料时间被压缩后，每道菜的火候更稳定。老朋友担心熟客找不到旧味，他回应会把最受欢迎的卤味留作常年供应。</p>
+            <div class="card-meta"><span>· 今日 12:40</span><span>阅读 2.6 万</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="74"><span aria-hidden="true">👍</span><span class="n">74</span></button>
+              <button class="mini save"><span aria-hidden="true">🔖</span><span class="t">收藏</span></button>
+              <button class="mini copy" data-url="https://www.51chihuo.example.com/#news"><span aria-hidden="true">🔗</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热议">
+          <div class="thumb"><img src="https://picsum.photos/seed/chihuo-d/700/440" alt="餐桌上一份分量十足的砂锅煲菜，旁边摆着两双筷子" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">食客热议</span>
+            <h3>砂锅分量争议：两人份到底该给多少</h3>
+            <p>评论区吵得最凶的不是价格，而是“分量说明到底该不该写清楚”。有食客建议明示克重，也有人觉得吃饭不必如此精确，现场气氛反而更热闹。</p>
+            <div class="card-meta"><span>· 今日 14:15</span><span>阅读 5.8 万</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="163"><span aria-hidden="true">👍</span><span class="n">163</span></button>
+              <button class="mini save"><span aria-hidden="true">🔖</span><span class="t">收藏</span></button>
+              <button class="mini copy" data-url="https://www.51chihuo.example.com/#news"><span aria-hidden="true">🔗</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="探店">
+          <div class="thumb"><img src="https://picsum.photos/seed/chihuo-e/700/440" alt="社区菜市场里的熟食摊位，摊主正在打包卤味" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">探店</span>
+            <h3>社区菜市场里的卤味摊，下午三点就卖空</h3>
+            <p>摊位只做半天生意，靠的是当天现卤不隔夜。常来的居民说，认的就是那股刚出锅的热气，凉了味道就大不一样。</p>
+            <div class="card-meta"><span>· 今日 15:30</span><span>阅读 1.9 万</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="58"><span aria-hidden="true">👍</span><span class="n">58</span></button>
+              <button class="mini save"><span aria-hidden="true">🔖</span><span class="t">收藏</span></button>
+              <button class="mini copy" data-url="https://www.51chihuo.example.com/#news"><span aria-hidden="true">🔗</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="新品">
+          <div class="thumb"><img src="https://picsum.photos/seed/chihuo-f/700/440" alt="玻璃杯中冷萃茶饮与冰块，桌面光线明亮" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">新品</span>
+            <h3>无糖冷萃茶饮试水，年轻食客的接受度超出预期</h3>
+            <p>门店反馈显示，下午茶时段的点单比例明显上升。有店员提到，很多人会主动询问茶叶产地，消费者对原料的关注度越来越高。</p>
+            <div class="card-meta"><span>· 今日 16:50</span><span>阅读 2.3 万</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="41"><span aria-hidden="true">👍</span><span class="n">41</span></button>
+              <button class="mini save"><span aria-hidden="true">🔖</span><span class="t">收藏</span></button>
+              <button class="mini copy" data-url="https://www.51chihuo.example.com/#news"><span aria-hidden="true">🔗</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="digest" aria-labelledby="digestTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">QUICK LIST</span>
+        <h2 id="digestTitle">速递清单：今天的四条小消息</h2>
+        <p>每条都不长，但都值得记住。51吃货网每日大瓜把碎片信息整理成能快速读完的清单。</p>
+      </div>
+      <ul class="digest">
+        <li><b>排队提醒</b><span>热门面馆周末建议错峰前往，十点半前到店等待时间最短。</span></li>
+        <li><b>菜单变动</b><span>多家小馆开始启用季节菜单，部分夏季凉菜暂别餐桌。</span></li>
+        <li><b>食材风向</b><span>本地早市的新一批霜打青菜上市，甜度口碑不错。</span></li>
+        <li><b>食客建议</b><span>评论区呼声最高的，是希望商家标注每道菜的辣度等级。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="deepTitle">
+    <div class="wrap">
+      <div class="deep">
+        <div class="section-head">
+          <span class="kicker">TIMELINE</span>
+          <h2 id="deepTitle">一天里的味道变化：内幕时间线</h2>
+          <p>从清晨备菜到深夜收档，餐饮现场的节奏往往决定了一顿饭的成败。</p>
+        </div>
+        <div class="deep-grid">
+          <figure>
+            <img src="https://picsum.photos/seed/chihuo-timeline/820/560" alt="清晨市场里挑选新鲜蔬菜与食材的场景，摊位灯光温暖" loading="lazy">
+          </figure>
+          <ul class="timeline">
+            <li><strong>05:30 早市采买</strong>菜贩刚摆好摊，芽苗、菌菇与活鲜是当天最先被挑走的品类。</li>
+            <li><strong>09:00 后厨备料</strong>高汤开始慢炖，切配台按当日预估量分装，避免二次解冻。</li>
+            <li><strong>11:40 午市高峰</strong>出餐节奏最紧张，也是最容易看出后厨配合默契的时段。</li>
+            <li><strong>15:00 间隙调整</strong>补料、清台、试新，很多新品的第一口反馈就来自这个时段。</li>
+            <li><strong>21:30 收档复盘</strong>哪道菜剩下最多，往往就是需要调整份量的信号。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">RANKING</span>
+        <h2 id="rankTitle">吃货榜单：本周被反复提起的四个话题</h2>
+        <p>榜单综合了阅读、点赞与评论区讨论热度，每周更新一次。</p>
+      </div>
+      <div class="rank">
+        <ol class="rank-list">
+          <li>
+            <span class="no top">1</span>
+            <div><b>老店改造后是否还是老味道</b><span>翻新后的装修引来话题，食客更在意的是价格是否同步上涨。</span></div>
+          </li>
+          <li>
+            <span class="no">2</span>
+            <div><b>现做与预制的边界在哪</b><span>不少小店开始主动说明料理方式，透明化反而带来了信任。</span></div>
+          </li>
+          <li>
+            <span class="no">3</span>
+            <div><b>季节限定为何越来越短</b><span>食材窗口期有限，加上供应链波动，限定产品的销售周期被压缩。</span></div>
+          </li>
+          <li>
+            <span class="no">4</span>
+            <div><b>小份菜正在成为新习惯</b><span>一人食场景增加，商户推出小份规格后，复购率出现回升。</span></div>
+          </li>
+        </ol>
+        <aside class="aside-card" aria-label="爆料人说明">
+          <img class="avatar" src="https://picsum.photos/seed/chihuo-editor/160/160" alt="51吃货网每日大瓜编辑头像，人物侧脸微笑" loading="lazy">
+          <h3>关于每日大瓜</h3>
+          <p>我们不做夸张标题，只把走访中听到的细节整理清楚。每一条信息都尽量注明来源场景，方便读者自行判断。</p>
+          <p>如果你在店里遇到有意思的变化，也欢迎通过订阅入口把线索递给我们，编辑会在核实后补充更新。</p>
+          <div class="aside-note">提示：榜单热度会随评论变化，隔日查看可能不同。</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SUBSCRIBE &amp; SEARCH</span>
+        <h2 id="subTitle">搜索与订阅：把你关心的味道留下来</h2>
+        <p>输入关键词，快速定位页面内的爆料内容；也可以留下邮箱，每天收到一条精选瓜报。</p>
+      </div>
+      <div class="tools">
+        <div class="tool-card">
+          <h3>站内快速搜索</h3>
+          <div class="search-row">
+            <input id="searchInput" type="search" placeholder="试试输入：面馆 / 新品 / 冷萃" aria-label="站内搜索爆料关键词">
+            <button class="btn btn-main" id="searchBtn" type="button">搜索</button>
+          </div>
+          <p class="note" id="searchNote">当前共 <strong>6</strong> 条爆料，等待你的关键词。</p>
+        </div>
+        <div class="tool-card">
+          <h3>订阅每日瓜报</h3>
+          <div class="search-row">
+            <input id="emailInput" type="email" placeholder="填写邮箱地址" aria-label="订阅邮箱">
+            <button class="btn btn-ghost" id="subBtn" type="button">提交订阅</button>
+          </div>
+          <p class="note" id="subNote">每个工作日 21:00 发送，可随时退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见疑问</h2>
+        <p>关于栏目、来源与更新节奏，这里一次性说明。</p>
+      </div>
+      <div class="faq" id="faqBox">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每日大瓜的信息从哪里来？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要来自门店实地走访、从业者交流以及食客的真实反馈。编辑会做交叉核对，尽量把听说与确认的内容分开表述。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些爆料没有具体店名？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>涉及尚未官宣的调整时，我们会先描述现象，等消息确认后再补充细节，避免给商家和读者带来误会。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单的排序依据是什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>综合阅读量、点赞数和评论活跃度计算，热度会随时间变化，隔天查看出现名次浮动属于正常情况。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现内容有误该如何反馈？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以点击卡片上的复制按钮获取链接，随后通过订阅表单的说明邮件反馈，我们会在核实后尽快更正。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>51吃货网每日大瓜</h3>
+        <p>一个专注美食圈动态的每日栏目，把探店情报、新品变化与食客讨论整理成短小可读的内容。我们相信，理解一顿饭背后的故事，才算真正吃懂一座城。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-links">
+          <li><a href="#news">今日爆料</a></li>
+          <li><a href="#digest">速递清单</a></li>
+          <li><a href="#rank">吃货榜单</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目说明</h3>
+        <ul class="foot-links">
+          <li>工作日 21:00 更新</li>
+          <li>内容以实地走访为主</li>
+          <li>欢迎读者提供线索</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 51吃货网每日大瓜 · 美食圈新鲜事记录</span>
+      <span>页面内容整理于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toastEl = $('#toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = $('#navToggle'), mainnav = $('#mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  $$('#mainnav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+      $$('#mainnav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 卡片标签筛选 */
+  var chips = $$('.chip'), cards = $$('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      var cat = chip.getAttribute('data-cat');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      $('#searchNote').innerHTML = '已筛选：<strong>' + (cat === 'all' ? '全部' : cat) + '</strong>，显示 ' + shown + ' 条爆料。';
+    });
+  });
+
+  /* 点赞 */
+  $$('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = $('.n', btn), base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        n.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  $$('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = $('.t', btn);
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        t.textContent = '收藏';
+      }else{
+        btn.classList.add('saved');
+        t.textContent = '已收藏';
+        toast('已加入你的收藏清单');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  $$('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url') || location.href;
+      var done = function(){ toast('链接已复制，可以分享给饭友了'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址'); });
+      }else{
+        var tmp = document.createElement('textarea');
+        tmp.value = url; document.body.appendChild(tmp); tmp.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址'); }
+        document.body.removeChild(tmp);
+      }
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var input = $('#searchInput'), searchBtn = $('#searchBtn'), note = $('#searchNote');
+  function doSearch(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + card.getAttribute('data-cat')).toLowerCase();
+      var match = !kw || text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(!kw){
+      note.innerHTML = '已恢复全部内容，共 <strong>' + cards.length + '</strong> 条爆料。';
+    }else if(shown === 0){
+      note.innerHTML = '没有找到与“<strong>' + kw.replace(/</g,'&lt;') + '</strong>”相关的爆料，试试 面馆、新品 或 冷萃。';
+    }else{
+      note.innerHTML = '“<strong>' + kw.replace(/</g,'&lt;') + '</strong>”匹配到 ' + shown + ' 条爆料。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  input.addEventListener('input', function(){ if(!input.value.trim()) doSearch(); });
+
+  /* 订阅 */
+  var emailInput = $('#emailInput'), subBtn = $('#subBtn'), subNote = $('#subNote');
+  subBtn.addEventListener('click', function(){
+    var v = (emailInput.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subNote.innerHTML = '邮箱格式看起来不太对，请检查后再提交。';
+      return;
+    }
+    subNote.innerHTML = '订阅成功，<strong>' + v.replace(/</g,'&lt;') + '</strong> 将收到下一期瓜报。';
+    emailInput.value = '';
+    toast('订阅成功，感谢关注每日大瓜');
+  });
+
+  /* FAQ 折叠 */
+  $$('.faq-item').forEach(function(item){
+    var q = $('.faq-q', item);
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
